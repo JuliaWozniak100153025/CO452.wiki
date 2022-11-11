@@ -1,6 +1,6 @@
-### Welcome to the CO452 CW1 wiki page!
+### Welcome to my wiki page!
 
-# CW1 WIKI PAGE
+# CO452 CW1 WIKI PAGE
 
 **List of features required for the project:**
 * Add a new song to the list of songs 
