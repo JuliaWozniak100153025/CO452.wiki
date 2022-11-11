@@ -16,15 +16,14 @@
 
 Design Class Diagram: 
 
- 
+![image](https://user-images.githubusercontent.com/114222286/201329707-f80236f4-c8ed-4d90-97d5-6c09f9ab75eb.png) 
 
 Design Use Case Diagram: 
 
+![image](https://user-images.githubusercontent.com/114222286/201329546-554c20ae-e26d-489c-ac0c-60fdc4608e71.png)
 
 
-
-
-**The Menu/Features of the program:**
+**The Menu/Features of the program created:**
 
 * [1]Add a new song to the list of songs
 * [2] Remove a song from list of songs
@@ -40,7 +39,7 @@ Four classes were made in this project. ‘InputReader.java’ is a pre-created 
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-ff6017e6-7fff-03e8-9fdd-f802c742fc56"><h2 dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:18pt;margin-bottom:0pt;padding:0pt 0pt 6pt 0pt;"><span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;</span><span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Testing&nbsp;</span></h2><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">All screenshots can be found labeled below the column.</span></p><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;">&nbsp;</p><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;">&nbsp;</p><div dir="ltr" style="margin-left:-48.75pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-ff6017e6-7fff-03e8-9fdd-f802c742fc56"><h2 dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:18pt;margin-bottom:0pt;padding:0pt 0pt 6pt 0pt;"><span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;</span><span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Testing&nbsp;</span></h2><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">All screenshots can be found labeled accordingly below the column.</span></p><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;">&nbsp;</p><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;">&nbsp;</p><div dir="ltr" style="margin-left:-48.75pt;" align="left">
 
 ID | Source Code | Expected Outcome | End Result
 -- | -- | -- | --
