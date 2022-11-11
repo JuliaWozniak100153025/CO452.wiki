@@ -58,6 +58,7 @@ Exit | /* Exit the menu. Menu will not run again. */       	     	ca
 
 **Create a colourful menu** - One of the improvements I would make if there was no time limitation for this project would be adding a colour scheme to the menu. It would be more appealing for the user when using the program.
 
-**Removing the error when key pressed in menu** - This is not affecting the programs functionality or any features within, however during the testing process it has come to my attention, that when the key is pressed to break menu, the error command is showed, as when the user presses a key, it is not an integer, and it is specified for the integer to be input in the InputReader method. Due to lack of time and as it does not affect functionality of the code, I have left it in at this time.
+**Removing the error command when key pressed in menu** - This is not affecting the programs functionality or any features within, however during the testing process it has come to my attention, that when the key is pressed to break menu, the error command is showed, as when the user presses a key, it is not an integer, and it is specified for the integer to be input in the InputReader method. Due to lack of time and as it does not affect functionality of the code, I have left it in at this time.
+
 
 
