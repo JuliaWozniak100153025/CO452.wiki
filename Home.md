@@ -1,4 +1,4 @@
-### Welcome to the CO452 CW! wiki page!
+### Welcome to the CO452 CW1 wiki page!
 
 # CW1 WIKI PAGE
 
